@@ -1,0 +1,142 @@
+[
+  {
+    "scheme": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "category": "Agriculture",
+    "eligibility": "All small and marginal farmers owning cultivable land",
+    "benefits": "₹6,000 per year, paid in 3 equal installments",
+    "application": "Apply online via pmkisan.gov.in or through CSC centers"
+  },
+  {
+    "scheme": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "Agriculture",
+    "eligibility": "All farmers including tenant farmers and sharecroppers",
+    "benefits": "Crop insurance coverage against natural calamities, pests, and diseases",
+    "application": "Enroll through banks, insurance companies, or CSCs"
+  },
+  {
+    "scheme": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+    "category": "Health",
+    "eligibility": "Low-income families as per SECC 2011 data",
+    "benefits": "₹5 lakh per family per year for secondary and tertiary healthcare",
+    "application": "Check eligibility on pmjay.gov.in and get e-card from CSC"
+  },
+  {
+    "scheme": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "category": "Women Empowerment",
+    "eligibility": "BPL families without an LPG connection",
+    "benefits": "Free LPG connection with first refill and stove",
+    "application": "Apply through LPG distributors with ID and ration card"
+  },
+  {
+    "scheme": "Make in India",
+    "category": "Entrepreneurship",
+    "eligibility": "Manufacturers and investors setting up in India",
+    "benefits": "Tax benefits, investment facilitation, policy support",
+    "application": "Apply through DPIIT and respective state portals"
+  },
+  {
+    "scheme": "Startup India",
+    "category": "Entrepreneurship",
+    "eligibility": "Innovative startups registered in India (less than 10 years old, turnover < ₹100 Cr)",
+    "benefits": "Tax exemptions, funding support, incubation, mentorship",
+    "application": "Register on startupindia.gov.in"
+  },
+  {
+    "scheme": "Stand-Up India",
+    "category": "Entrepreneurship",
+    "eligibility": "Women, SC/ST entrepreneurs",
+    "benefits": "Bank loans between ₹10 lakh – ₹1 crore for setting up enterprises",
+    "application": "Apply through standupmitra.in or bank branches"
+  },
+  {
+    "scheme": "Digital India",
+    "category": "Technology",
+    "eligibility": "Citizens, businesses, and government bodies",
+    "benefits": "Digital literacy, e-governance, broadband infrastructure",
+    "application": "Enroll via digital literacy centers"
+  },
+  {
+    "scheme": "Skill India (Pradhan Mantri Kaushal Vikas Yojana - PMKVY)",
+    "category": "Education & Skill Development",
+    "eligibility": "Youth aged 18–35 years",
+    "benefits": "Free skill training with certification and job placement",
+    "application": "Register on skillindia.gov.in"
+  },
+  {
+    "scheme": "Atal Pension Yojana (APY)",
+    "category": "Social Security",
+    "eligibility": "All Indian citizens aged 18–40 years",
+    "benefits": "Pension between ₹1,000 – ₹5,000 per month after age 60",
+    "application": "Apply through banks or post offices"
+  },
+  {
+    "scheme": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "category": "Banking & Finance",
+    "eligibility": "All Indian citizens, especially unbanked families",
+    "benefits": "Zero-balance savings account, RuPay card, accidental insurance",
+    "application": "Apply through nearest bank branch"
+  },
+  {
+    "scheme": "Sukanya Samriddhi Yojana (SSY)",
+    "category": "Women Empowerment",
+    "eligibility": "Parents of girl children below 10 years",
+    "benefits": "High interest savings scheme for girl child education/marriage",
+    "application": "Open account in banks or post offices"
+  },
+  {
+    "scheme": "National Social Assistance Programme (NSAP)",
+    "category": "Social Security",
+    "eligibility": "BPL elderly, widows, and persons with disabilities",
+    "benefits": "Monthly pension ranging from ₹200–₹500",
+    "application": "Apply via state social welfare departments"
+  },
+  {
+    "scheme": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "category": "Entrepreneurship",
+    "eligibility": "Non-corporate, non-farm small/micro enterprises",
+    "benefits": "Loans up to ₹10 lakh under Shishu, Kishor, Tarun categories",
+    "application": "Apply through banks, NBFCs, MFIs"
+  },
+  {
+    "scheme": "Swachh Bharat Mission (SBM)",
+    "category": "Sanitation",
+    "eligibility": "All Indian citizens, especially rural households",
+    "benefits": "Incentives for household toilets, public sanitation facilities",
+    "application": "Apply via gram panchayat or local bodies"
+  },
+  {
+    "scheme": "Smart Cities Mission",
+    "category": "Urban Development",
+    "eligibility": "Selected cities nominated by state governments",
+    "benefits": "Funding for urban infrastructure, smart governance, mobility",
+    "application": "Implemented by urban local bodies"
+  },
+  {
+    "scheme": "Housing for All (Pradhan Mantri Awas Yojana - PMAY)",
+    "category": "Housing",
+    "eligibility": "Urban and rural poor, middle-income families",
+    "benefits": "Interest subsidy on home loans, financial assistance for housing",
+    "application": "Apply on pmaymis.gov.in or through banks"
+  },
+  {
+    "scheme": "Beti Bachao Beti Padhao (BBBP)",
+    "category": "Women Empowerment",
+    "eligibility": "All Indian citizens",
+    "benefits": "Awareness programs, incentives for girl child education",
+    "application": "Implemented via state/district level offices"
+  },
+  {
+    "scheme": "National Rural Employment Guarantee Act (MGNREGA)",
+    "category": "Employment",
+    "eligibility": "Rural households willing to do unskilled manual work",
+    "benefits": "100 days of guaranteed wage employment",
+    "application": "Apply at gram panchayat offices"
+  },
+  {
+    "scheme": "Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY)",
+    "category": "Food Security",
+    "eligibility": "All NFSA ration card holders",
+    "benefits": "Free 5 kg food grains per person per month",
+    "application": "Automatic through ration cards"
+  }
+]
